@@ -67,8 +67,8 @@ modules:
           - com.github.zocker_160.SyncThingy
           - com.heroicgameslauncher.hgl
           - com.protonvpn.www
+          - dev.deedles.Trayscale
           - io.freetubeapp.FreeTube
-          - io.github.martchus.syncthingtray
           - io.github.peazip.PeaZip
           - io.mpv.Mpv
           - fr.handbrake.ghb
